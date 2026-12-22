@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Caroline! 👋
 
-<!--
-**qinmingyue871/qinmingyue871** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate student interested in Computer Science and Mathematics, exploring the intersection of technology, mathematics, and creativity.
 
-Here are some ideas to get you started:
+## Academic Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Science
+- Applied Mathematics
+- Artificial Intelligence
+- Quantitative Finance
+
+## Technical Background
+
+- Mathematics: Multivariable Calculus
+- Basic Programming: C++ and Python
+
+## Currently Exploring
+
+- Linear Algebra
+- Data Structures and Algorithms
+- Object-Oriented Programming
+
+## Beyond Coding
+
+🎨 Visual Art · 📚 Literature · 🎹 Music · 🔭 Astronomy
