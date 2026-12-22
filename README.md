@@ -23,3 +23,5 @@ I'm an undergraduate student interested in Computer Science and Mathematics, exp
 ## Beyond Coding
 
 🎨 Visual Art · 📚 Literature · 🎹 Music · 🔭 Astronomy
+
+*Anime enthusiast*
