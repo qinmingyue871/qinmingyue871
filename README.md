@@ -24,4 +24,4 @@ I'm an undergraduate student interested in Computer Science and Mathematics, exp
 
 🎨 Visual Art · 📚 Literature · 🎹 Music · 🔭 Astronomy
 
-*Anime enthusiast*
+*Anime enthusiast, Gintama lover*
